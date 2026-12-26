@@ -1,0 +1,53 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CodeCamp Registration</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+    <div class="form-card">
+    <h1 class="form-title">Join CodeCamp 2026</h1>
+    <p class="form-subtitle">A 4-week online bootcamp for beginners.</p>
+    <ul class="benefits">
+    <li>Live sessions every week</li>
+    <li>Private mentor for your group</li>
+    <li>Certificate after the final project</li>
+    </ul>
+    <form>
+    <div class="field">
+    <label class="required" for="name">Full name</label>
+    <input type="text" id="name" placeholder="e.g. Sara Ali" required>
+    </div>
+    <div class="field">
+    <label class="required" for="email">Email</label>
+    <input type="email" id="email" placeholder="you@example.com" required>
+    </div>
+    <div class="field">
+    <label for="phone">Phone</label>
+    <input type="tel" id="phone" placeholder="01x xxxx xxxx">
+    </div>
+    <div class="field">
+    <label class="required" for="password">Password</label>
+    <input type="password" id="password" placeholder="At least 8 characters" required>
+    </div>
+    <div class="field">
+        <label for="track">Track</label>
+        <select id="track">
+        <option>Front-End</option>
+        <option>Back-End</option>
+        <option>UI/UX</option>
+    </select>
+    </div>
+    <p class="terms"><input type="checkbox" id="terms"> <label for="terms">I agree to the terms and conditions</label></p>
+    <button type="submit" class="submit-btn">Create Account</button>
+    </form>
+    <p class="login-text">Already have an account? <a href="#">Log in</a></p>
+</div>
+        
+    </body>
+    </html>
